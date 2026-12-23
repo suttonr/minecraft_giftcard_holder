@@ -25,11 +25,12 @@ This is a 3D-printable box for a Minecraft gift card. The box looks like a Minec
 | Card cavity | 89.0 x 57.4 mm, 16 mm deep |
 | Outer size (closed) | 95.0 x 63.4 x 30.0 mm |
 | Outer size with latch | 95.0 x 66.4 x 30.0 mm |
-| Lid lip clearance | 0.2 mm on each side |
+| Lid lip clearance | 0.5 mm on each side |
+| Latch to lid clearance | 0.5 mm |
 | Panel recess | 6.0 mm high, 1.2 mm deep |
-| Long panel | 88.7 x 5.7 x 1.2 mm |
-| Short panel | 57.1 x 5.7 x 1.2 mm |
-| Panel clearance | 0.15 mm on each edge |
+| Long panel | 88.0 x 5.0 x 1.2 mm |
+| Short panel | 56.4 x 5.0 x 1.2 mm |
+| Panel clearance | 0.5 mm on each edge |
 
 ## Features
 
@@ -37,7 +38,7 @@ This is a 3D-printable box for a Minecraft gift card. The box looks like a Minec
 - The panels are flush with the outer surface when installed.
 - A creeper face engraved in the top of the lid.
 - A latch on the front of the body. The latch goes up over the lid front. The latch is for decoration only. It does not lock.
-- A lip on the lid that goes into the body. The lip holds the lid in position by friction.
+- A lip on the lid that goes into the body. The lip keeps the lid aligned. The clearance is 0.5 mm, thus the lid is a loose fit. It does not stay on by friction.
 - A finger pocket in the floor of the body, at the front. Push the card down at this pocket to lift it out.
 
 ## Print Instructions
@@ -54,8 +55,8 @@ This is a 3D-printable box for a Minecraft gift card. The box looks like a Minec
 
 1. Remove the brim or the elephant foot from the panel edges, if necessary.
 2. Put the panel in the recess with the plank grooves out. The chamfered edge goes in first.
-3. Push the panel into the recess.
-4. If the panel is loose, apply a small quantity of glue (cyanoacrylate) in the recess first.
+3. Apply a small quantity of glue (cyanoacrylate) in the recess. The panel clearance is 0.5 mm, thus the panel is loose without glue.
+4. Push the panel into the recess. Make the gaps equal on all edges before the glue becomes hard.
 
 ## Fit Adjustment
 

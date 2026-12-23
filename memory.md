@@ -14,19 +14,22 @@
 - Branch: `main`. The repo has no remote. A pull is not possible.
 - Task 1 (create the holder): complete. Commit 0babd5f.
 - Task 1 review poll: 10 minutes, no review found.
-- Task 2 (add inset panel STLs for the body and the lid): complete.
+- Task 2 (add inset panel STLs for the body and the lid): complete. Commit fc131ec.
+- Task 2 review poll: 10 minutes, no review found.
+- Task 3 (increase all fit clearances to 0.5 mm minimum): complete.
 
 ## Design Decisions
 
 - Theme: Minecraft chest. 4 unique parts: body, lid, long panel, short panel.
 - Each part is 1 color. Panels can be a different color from the body and the lid.
 - 12 panels: body has 2 on each side, lid has 1 on each side. All panels are 6.0 mm high, so only 2 panel types are necessary.
-- Panel recess: 1.2 mm deep. Panel: 1.2 mm thick (flush). Clearance 0.15 mm on each edge. Back edges have a 0.3 mm chamfer.
+- Panel recess: 1.2 mm deep. Panel: 1.2 mm thick (flush). Clearance 0.5 mm on each edge (user request, task 3). Panels need glue. Back edges have a 0.3 mm chamfer.
 - The latch moved from the lid to the body top band. It does not cover a recess, so all panels go in from the front.
 - The latch underside is at 45 degrees. No supports are necessary.
 - Card: CR80, 85.6 x 54.0 mm. Clearance: 1.7 mm on each side.
 - The card lies flat in the body. A finger pocket in the floor helps to remove the card.
-- The lid has a lip with 0.2 mm clearance on each side. The lid stays on by friction.
+- The lid has a lip with 0.5 mm clearance on each side (user request, task 3). The lid is a loose fit.
+- The latch has 0.5 mm clearance to the lid front face.
 - The lid STL is turned over for printing. No supports are necessary.
 
 ## Tools
@@ -39,7 +42,7 @@
 
 - Body: manifold, genus 0.
 - Lid: manifold, genus 0.
-- Panels: manifold, genus 0. Long 88.7 x 5.7 x 1.2 mm. Short 57.1 x 5.7 x 1.2 mm.
+- Panels: manifold, genus 0. Long 88.0 x 5.0 x 1.2 mm. Short 56.4 x 5.0 x 1.2 mm.
 - Panel plate: 12 separate solids.
 - Collision checks (empty intersection): body and panels, lid and panels, body and lid.
 

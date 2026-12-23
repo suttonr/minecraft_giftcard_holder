@@ -28,12 +28,12 @@ lid_h       = 10.0;  // lid outer height
 lid_top_t   = 3.0;   // lid top thickness
 lip_t       = 1.6;   // lid lip thickness
 lip_h       = 5.0;   // lid lip depth into body
-fit_gap     = 0.2;   // lip to body clearance on each side
+fit_gap     = 0.5;   // lip to body and latch to lid clearance on each side
 
 /* [Inset panels] */
 panel_h     = 6.0;   // recess height (same on body and lid)
 panel_t     = 1.2;   // recess depth = panel thickness (flush fit)
-inlay_gap   = 0.15;  // panel to recess clearance on each edge
+inlay_gap   = 0.5;   // panel to recess clearance on each edge
 side_frame  = 3.0;   // frame width at the vertical corners
 mid_bar     = 3.0;   // body bar between the 2 stacked panels
 panel_chamfer = 0.3; // chamfer on the panel back edges (lead-in)
