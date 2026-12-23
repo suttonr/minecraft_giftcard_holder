@@ -11,12 +11,14 @@
 
 ## Status
 
-- Branch: `main`. The repo has no remote. A pull is not possible.
-- Task 1 (create the holder): complete. Commit 0babd5f.
+- Branch: `main`. Remote: `origin` = `git@github.com:suttonr/minecraft_giftcard_holder.git` (added outside this agent at 13:25 on 2026-12-23).
+- `git fetch` from this agent times out (SSH auth is not available in the agent shell). The user must pull and push.
+- History note: at 13:25 the user remade the history as 1 "Initial Commit" (`0b1c5bd`, on `origin/main`). The old commits `0babd5f` and `fc131ec` do not exist now. Their content is in `0b1c5bd`.
+- Task 1 (create the holder): complete. Now in `0b1c5bd`.
 - Task 1 review poll: 10 minutes, no review found.
-- Task 2 (add inset panel STLs for the body and the lid): complete. Commit fc131ec.
+- Task 2 (add inset panel STLs for the body and the lid): complete. Now in `0b1c5bd`.
 - Task 2 review poll: 10 minutes, no review found.
-- Task 3 (increase all fit clearances to 0.5 mm minimum): complete.
+- Task 3 (increase all fit clearances to 0.5 mm minimum): complete. Commit `4380fbf` (local only, not pushed).
 
 ## Design Decisions
 
